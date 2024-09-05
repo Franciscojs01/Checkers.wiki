@@ -7,5 +7,5 @@
 # Checkers game:
   I created this game for my final exam in programming logic.
 
-- Rules:
+- Rules: players can only move checkers in diagonals, if an opponent stays in the way you can capture him.
   
