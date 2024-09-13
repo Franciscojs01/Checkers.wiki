@@ -1,5 +1,5 @@
 # Welcome to the Checkers wiki!
-![Image Background](https://github.com/Franciscojs01/Checkers/blob/master/Images/fundo.jpg).
+![Image Background](https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=1200,height=675/catalog/crunchyroll/a249096c7812deb8c3c2c907173f3774.jpg).
 
 # Link:
 > https://editor.p5js.org/franciscojosejr92/full/eKPVfIFSn
